@@ -1,0 +1,11 @@
+streamlit
+PyWavelets
+soundfile
+remotezip
+requests
+scikit-learn
+scipy
+matplotlib
+joblib
+pandas
+numpy
